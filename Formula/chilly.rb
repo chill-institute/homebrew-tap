@@ -8,23 +8,23 @@ class Chilly < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/chill-institute/chill-cli/releases/download/v2.8.1/chilly_2.8.1_darwin_amd64.tar.gz"
-      sha256 "37512e3836b72ba2768b4d4e34cededeb09891ff95b9c03be928b1c8b29d7535"
+      url "https://github.com/chill-institute/chill-cli/releases/download/v2.8.2/chilly_2.8.2_darwin_amd64.tar.gz"
+      sha256 "36dc88db73ced786a01007780da587ee7f4ea9490859e7895ea96f559cfdecf4"
     end
     on_arm do
-      url "https://github.com/chill-institute/chill-cli/releases/download/v2.8.1/chilly_2.8.1_darwin_arm64.tar.gz"
-      sha256 "cf49b4fe625ba36098f21b9acb3d35d639455e3d6f600e45ac04a1d052032b91"
+      url "https://github.com/chill-institute/chill-cli/releases/download/v2.8.2/chilly_2.8.2_darwin_arm64.tar.gz"
+      sha256 "c602ff60867685b7977ddebdcb98c24e907a1e15251177833c8181d8a3d50377"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/chill-institute/chill-cli/releases/download/v2.8.1/chilly_2.8.1_linux_amd64.tar.gz"
-      sha256 "9bd4ab3af7e0d54557e2f613103c00ec55b363528feed3a2bb783e4b524f2399"
+      url "https://github.com/chill-institute/chill-cli/releases/download/v2.8.2/chilly_2.8.2_linux_amd64.tar.gz"
+      sha256 "40d4b5d28b96aefd8a85ab33625939cac0af73739c8a9009eb2a8a682c9b78d0"
     end
     on_arm do
-      url "https://github.com/chill-institute/chill-cli/releases/download/v2.8.1/chilly_2.8.1_linux_arm64.tar.gz"
-      sha256 "7b5595e156b01cccb180fccc799cf4fbca91b6dbf8493554874e6b7d49a1fbe9"
+      url "https://github.com/chill-institute/chill-cli/releases/download/v2.8.2/chilly_2.8.2_linux_arm64.tar.gz"
+      sha256 "14d9f3d1bb924e68834aac58efecaa9ba2ea2757042868d17f8a25c48ca598f2"
     end
   end
 
